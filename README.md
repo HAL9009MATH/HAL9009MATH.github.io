@@ -20,4 +20,4 @@ Feel free to reach out to me at [fabio@ucsc.edu](mailto:fabio@ucsc.edu). You can
 
 [2] **Isoperimetric profile function comparisons with Integral Ricci curvature bounds**, joint with [J. Lee](https://sites.google.com/view/jihyelee-math/). To appear in [Proceedings of AMS](https://arxiv.org/abs/2403.15973) (2025).
 
-[3] **Jacobian estimates and geometric inequalities under intermediate Ricci curvature**, joint with [K.-K. Kwong](https://scholars.uow.edu.au/kwok-kun-kwong) and [J. Lee](https://sites.google.com/view/jihyelee-math/). [arXiv:2609.13690](https://arxiv.org/abs/2609.13690) (2026).
+[3] **Jacobian estimates and geometric inequalities: intermediate Ricci curvature and quadratic decay**, joint with [K.-K. Kwong](https://scholars.uow.edu.au/kwok-kun-kwong) and [J. Lee](https://sites.google.com/view/jihyelee-math/). [arXiv:2609.13690](https://arxiv.org/abs/2609.13690) (2026).
